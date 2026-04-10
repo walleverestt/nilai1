@@ -1,0 +1,24 @@
+﻿
+  GET|HEAD  / .............................................. routes/web.php:11
+  GET|HEAD  confirm-password password.confirm ÔÇ║ Auth\ConfirmablePasswordContrÔÇª
+  POST      confirm-password ........ Auth\ConfirmablePasswordController@store
+  GET|HEAD  dashboard ...................................... routes/web.php:15
+  POST      email/verification-notification verification.send ÔÇ║ Auth\EmailVerÔÇª
+  GET|HEAD  forgot-password password.request ÔÇ║ Auth\PasswordResetLinkControllÔÇª
+  POST      forgot-password password.email ÔÇ║ Auth\PasswordResetLinkControllerÔÇª
+  GET|HEAD  login ......... login ÔÇ║ Auth\AuthenticatedSessionController@create
+  POST      login .................. Auth\AuthenticatedSessionController@store
+  POST      logout ...... logout ÔÇ║ Auth\AuthenticatedSessionController@destroy
+  PUT       password ........ password.update ÔÇ║ Auth\PasswordController@update
+  GET|HEAD  register ......... register ÔÇ║ Auth\RegisteredUserController@create
+  POST      register ..................... Auth\RegisteredUserController@store
+  POST      reset-password . password.store ÔÇ║ Auth\NewPasswordController@store
+  GET|HEAD  reset-password/{token} password.reset ÔÇ║ Auth\NewPasswordControlleÔÇª
+  GET|HEAD  storage/{path} storage.local ÔÇ║ vendor/laravel/framework/src/IllumÔÇª
+  PUT       storage/{path} storage.local.upload ÔÇ║ vendor/laravel/framework/srÔÇª
+  GET|HEAD  up vendor/laravel/framework/src/Illuminate/Foundation/ConfiguratiÔÇª
+  GET|HEAD  verify-email verification.notice ÔÇ║ Auth\EmailVerificationPromptCoÔÇª
+  GET|HEAD  verify-email/{id}/{hash} verification.verify ÔÇ║ Auth\VerifyEmailCoÔÇª
+
+                                                           Showing [20] routes
+
